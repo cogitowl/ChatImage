@@ -204,7 +204,7 @@
       ],
       "path": "fabric/fabric-26.2",
       "java": 25,
-      "status": "build-verified"
+      "status": "runtime-smoke-verified"
     },
     {
       "loader": "fabric",
@@ -214,7 +214,7 @@
       ],
       "path": "fabric/fabric-26.3",
       "java": 25,
-      "status": "build-verified"
+      "status": "runtime-smoke-verified"
     },
     {
       "loader": "fabric",
@@ -224,7 +224,7 @@
       ],
       "path": "fabric/fabric-26.4",
       "java": 25,
-      "status": "build-verified"
+      "status": "runtime-smoke-verified"
     },
     {
       "loader": "fabric",
@@ -234,7 +234,7 @@
       ],
       "path": "fabric/fabric-26.4.1",
       "java": 25,
-      "status": "build-verified"
+      "status": "runtime-smoke-verified"
     },
     {
       "loader": "quilt",
