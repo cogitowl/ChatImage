@@ -5,7 +5,7 @@
     "quilt"
   ],
   "minimum_minecraft": "1.19",
-  "latest_requested_minecraft": "26.2",
+  "latest_requested_minecraft": "26.4.1",
   "targets": [
     {
       "loader": "fabric",
@@ -202,9 +202,39 @@
       "game_versions": [
         "26.2"
       ],
-      "path": "modern/fabric-26.2",
+      "path": "fabric/fabric-26.2",
       "java": 25,
-      "status": "runtime-smoke-verified"
+      "status": "build-verified"
+    },
+    {
+      "loader": "fabric",
+      "target": "26.3",
+      "game_versions": [
+        "26.3"
+      ],
+      "path": "fabric/fabric-26.3",
+      "java": 25,
+      "status": "build-verified"
+    },
+    {
+      "loader": "fabric",
+      "target": "26.4",
+      "game_versions": [
+        "26.4"
+      ],
+      "path": "fabric/fabric-26.4",
+      "java": 25,
+      "status": "build-verified"
+    },
+    {
+      "loader": "fabric",
+      "target": "26.4.1",
+      "game_versions": [
+        "26.4.1"
+      ],
+      "path": "fabric/fabric-26.4.1",
+      "java": 25,
+      "status": "build-verified"
     },
     {
       "loader": "quilt",

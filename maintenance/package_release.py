@@ -13,7 +13,7 @@ def package(output, group):
     data = json.loads((ROOT / 'maintenance/targets.json').read_text())
     targets = [t for t in data['targets'] if
                group == 'all' or
-               (group == 'legacy' and t['path'].startswith('fabric/')) or
+               (group == 'legacy' and t['java'] < 25) or
                (group == '26.2' and t['target'] == '26.2')]
     if not targets:
         raise ValueError('No release targets selected')

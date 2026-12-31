@@ -1,4 +1,4 @@
-> **CoGitOwl continued branch: Fabric and Quilt only.** See [CONTINUED.md](CONTINUED.md) for Minecraft 1.19–26.2 targets, installation, and verification. The upstream documentation below is preserved for history; its Forge / NeoForge information is outside this branch’s maintenance scope.
+> **CoGitOwl continued branch** supports Minecraft 1.19–26.4.1 on Fabric and 1.19–26.2 on Quilt. See [CONTINUED.md](CONTINUED.md) for the version matrix, installation, and verification. The upstream documentation below is preserved for reference.
 
 <div align="right">
 🌍English / <a href="https://github.com/kitUIN/ChatImage#ChatImage">中文</a>

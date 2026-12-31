@@ -32,6 +32,15 @@ def collect(target, output):
             raise RuntimeError(f'Incomplete release jar {source.name}: missing {required - names}')
         if any(n.startswith('io/github/cogitowl/chatimage/') for n in names):
             raise RuntimeError('Smoke code must not be included in a release jar')
+        mod = json.loads(archive.read(metadata))
+        for entry in mod.get('mixins', []):
+            config = entry if isinstance(entry, str) else entry['config']
+            mixins = json.loads(archive.read(config))
+            for environment in ('mixins', 'client', 'server'):
+                for mixin in mixins.get(environment, []):
+                    class_path = f"{mixins['package']}.{mixin}".replace('.', '/') + '.class'
+                    if class_path not in names:
+                        raise RuntimeError(f'{source.name}: {config} refers to missing class {class_path}')
     output.mkdir(parents=True, exist_ok=True)
     destination = output / source.name
     shutil.copy2(source, destination)

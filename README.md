@@ -1,4 +1,4 @@
-> **CoGitOwl 维护分支：仅支持 Fabric 和 Quilt。** Minecraft 1.19–26.2 的版本清单、安装与验证情况见 [CONTINUED.md](CONTINUED.md)。下方保留上游历史文档，其 Forge / NeoForge 信息不属于本分支的维护范围。
+> **CoGitOwl 维护分支：Fabric 和 Quilt。** Fabric 覆盖 Minecraft 1.19–26.4.1，Quilt 覆盖 1.19–26.2。版本清单、安装与验证情况见 [CONTINUED.md](CONTINUED.md)。下方为上游历史文档。
 
 <div align="right">
 🌍<a href="https://github.com/kitUIN/ChatImage/blob/fabric-1.19.3/README_EN.md">English</a> / 中文
